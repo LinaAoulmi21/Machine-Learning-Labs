@@ -17,7 +17,7 @@ Each lab introduces a key algorithm or technique with interactive Jupyter notebo
 - NumPy, Pandas, Scikit-learn  
 - Matplotlib, Seaborn
 
-## 📦 Installation
+## Installation
 ```bash
 # Clone the repo
 git clone https://github.com/LinaAoulmi21/ML-LABS.git
